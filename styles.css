@@ -1,1 +1,127 @@
-/* css styles */
+
+/* General website styling */
+
+body {
+  background-color: #FAFAF7;
+  color: #334155;
+}
+
+/* Hero section */
+
+.hero-banner {
+  background: linear-gradient(135deg, #E5EFF0, #EDE9F5);
+  padding: 4rem 3rem;
+  border-radius: 20px;
+  margin: 1.5rem 0 3rem 0;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  color: #29475B;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-banner p {
+  color: #526477;
+  font-size: 1.15rem;
+}
+
+.hero-eyebrow {
+  color: #648B85;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+/* Category cards */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin: 2rem 0;
+}
+
+.category-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+}
+
+.category-card h3 {
+  font-size: 1.25rem;
+  margin-top: 0;
+  color: #334155;
+}
+
+.category-card p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+  color: #526477;
+}
+
+.health {
+  background-color: #DCEFE7;
+}
+
+.animals {
+  background-color: #F7E5DA;
+}
+
+.economics {
+  background-color: #E6E3F3;
+}
+
+.environment {
+  background-color: #F5EECF;
+}
+
+.education {
+  background-color: #DDEAF3;
+}
+
+.sports {
+  background-color: #F2DFE8;
+}
+
+/* Buttons */
+
+.btn-primary {
+  background-color: #547E79;
+  border-color: #547E79;
+}
+
+.btn-primary:hover {
+  background-color: #3F6863;
+  border-color: #3F6863;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-banner {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .hero-banner h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -11,21 +11,21 @@
     "href": "index.html",
     "title": "Data for Exploration",
     "section": "",
-    "text": "Welcome to Data for Exploration, an open collection of datasets designed for exploring statistics.\nWhether you’re learning statistics, teaching a course, or simply curious about the world, these datasets provide opportunities to investigate questions using data.\n\n\nExplore datasets from a variety of subject areas:\n\nHealth: Health, wellness, and medical research.\nAnimals: Wildlife, animal behavior, and adoption.\nEducation: Student outcomes and educational trends.\nEconomics: Income, employment, and economic trends.\nEnvironment: Climate, weather, and natural resources.\n\n\n\n\nBrowse our growing collection of downloadable datasets, complete with descriptions, variable definitions, and suggestions for statistical exploration."
+    "text": "OPEN DATA · OPEN DISCOVERY\n\n\n\nExplore datasets, investigate interesting questions, and discover the stories hidden in data.\nExplore Datasets"
   },
   {
-    "objectID": "index.html#discover-data",
-    "href": "index.html#discover-data",
+    "objectID": "index.html#explore-by-subject",
+    "href": "index.html#explore-by-subject",
     "title": "Data for Exploration",
-    "section": "",
-    "text": "Explore datasets from a variety of subject areas:\n\nHealth: Health, wellness, and medical research.\nAnimals: Wildlife, animal behavior, and adoption.\nEducation: Student outcomes and educational trends.\nEconomics: Income, employment, and economic trends.\nEnvironment: Climate, weather, and natural resources."
+    "section": "Explore by Subject",
+    "text": "Explore by Subject\nFind data from the world around us.\n\n\n♥ Health\nHealth, wellness, and medical research.\n\n\n♡ Animals\nWildlife, animal behavior, and adoption.\n\n\n↗ Economics\nIncome, employment, and economic trends.\n\n\n♧ Environment\nClimate, weather, and natural resources.\n\n\n✎ Education\nStudent outcomes and educational trends.\n\n\n⚽ Sports\nAthletics, performance, and recreation."
   },
   {
-    "objectID": "index.html#start-exploring",
-    "href": "index.html#start-exploring",
+    "objectID": "index.html#discover-something-interesting",
+    "href": "index.html#discover-something-interesting",
     "title": "Data for Exploration",
-    "section": "",
-    "text": "Browse our growing collection of downloadable datasets, complete with descriptions, variable definitions, and suggestions for statistical exploration."
+    "section": "Discover Something Interesting",
+    "text": "Discover Something Interesting\nOur collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.\nBrowse All Datasets →\n:::"
   },
   {
     "objectID": "data/health/student-health.html",
