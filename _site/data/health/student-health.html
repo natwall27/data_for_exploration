@@ -99,7 +99,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Browse Datasets</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../student-health.qmd"> 
+    <a class="nav-link active" href="../../data/health/student-health.html" aria-current="page"> 
 <span class="menu-text">Sample Dataset</span></a>
   </li>  
   <li class="nav-item">
@@ -293,7 +293,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/natwall27\.github\.io\/data_for_exploration\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

@@ -1,30 +1,66 @@
-
 ---
 title: "Data for Exploration"
+page-layout: full
 ---
 
-# Explore Data
+:::: hero-banner
+::: hero-eyebrow
+OPEN DATA · OPEN DISCOVERY
+:::
 
-Welcome to Data for Exploration, an open collection of
-datasets designed for exploring statistics.
+# Wonder. Explore. Discover.
 
-Whether you're learning statistics, teaching a course,
-or simply curious about the world, these datasets provide
-opportunities to investigate questions using data.
+Explore datasets, investigate interesting questions, and discover the stories hidden in data.
 
-## Discover Data
+[Explore Datasets](datasets.qmd){.btn .btn-primary .btn-lg}
+::::
 
-Explore datasets from a variety of subject areas:
+## Explore by Subject
 
-- **Health:** Health, wellness, and medical research.
-- **Animals:** Wildlife, animal behavior, and adoption.
-- **Education:** Student outcomes and educational trends.
-- **Economics:** Income, employment, and economic trends.
-- **Environment:** Climate, weather, and natural resources.
+Find data from the world around us.
 
-## Start Exploring
+::::::::: category-grid
+::: {.category-card .health}
+### ♥ Health
 
-Browse our growing collection of downloadable datasets,
-complete with descriptions, variable definitions, and
-suggestions for statistical exploration.
+Health, wellness, and medical research.
+:::
 
+::: {.category-card .animals}
+### ♡ Animals
+
+Wildlife, animal behavior, and adoption.
+:::
+
+::: {.category-card .economics}
+### ↗ Economics
+
+Income, employment, and economic trends.
+:::
+
+::: {.category-card .environment}
+### ♧ Environment
+
+Climate, weather, and natural resources.
+:::
+
+::: {.category-card .education}
+### ✎ Education
+
+Student outcomes and educational trends.
+:::
+
+::: {.category-card .sports}
+### ⚽ Sports
+
+Athletics, performance, and recreation.
+:::
+:::::::::
+
+## Discover Something Interesting
+
+Our collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.
+
+[Browse All Datasets →](datasets.qmd)
+
+:::

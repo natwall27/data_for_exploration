@@ -13,7 +13,7 @@ website:
         text: Home
       - href: datasets.qmd
         text: Browse Datasets
-      - href: student-health.qmd
+      - href: data/health/student-health.qmd
         text: Sample Dataset
       - href: about.qmd
         text: About
