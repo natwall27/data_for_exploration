@@ -10,5 +10,8 @@
   },
   "datasets.qmd": {
     "datasets.html": "2b945e0e"
+  },
+  "data/animals/animal_shelter_intakes.qmd": {
+    "animal_shelter_intakes.html": "3fd8dd0f"
   }
 }

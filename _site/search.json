@@ -4,7 +4,14 @@
     "href": "datasets.html",
     "title": "Browse Datasets",
     "section": "",
-    "text": "Explore the Collection\nFind datasets by subject area or statistical topic.\nOur collection includes data suitable for descriptive statistics, data visualization, probability, inference, and regression.\nMore datasets coming soon!"
+    "text": "Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.\n\n\n\nExplore health and lifestyle characteristics among high school students.\nSubject: Health and Education\nStatistical concepts: Descriptive Statistics, Regression\nView Dataset →\nExample dataset page — data forthcoming\n\n\n\n\nWe’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Dataset"
+  },
+  {
+    "objectID": "datasets.html#more-datasets-coming-soon",
+    "href": "datasets.html#more-datasets-coming-soon",
+    "title": "Browse Datasets",
+    "section": "",
+    "text": "We’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Dataset"
   },
   {
     "objectID": "index.html",
@@ -14,18 +21,60 @@
     "text": "OPEN DATA · OPEN DISCOVERY\n\n\n\nExplore datasets, investigate interesting questions, and discover the stories hidden in data.\nExplore Datasets"
   },
   {
-    "objectID": "index.html#discover-data",
-    "href": "index.html#discover-data",
+    "objectID": "index.html#explore-by-subject",
+    "href": "index.html#explore-by-subject",
     "title": "Data for Exploration",
-    "section": "",
-    "text": "Explore datasets from a variety of subject areas:\n\nHealth: Health, wellness, and medical research.\nAnimals: Wildlife, animal behavior, and adoption.\nEducation: Student outcomes and educational trends.\nEconomics: Income, employment, and economic trends.\nEnvironment: Climate, weather, and natural resources."
+    "section": "Explore by Subject",
+    "text": "Explore by Subject\nFind data from the world around us.\n\n\n♥ Health\nHealth, wellness, and medical research.\n\n\n♡ Animals\nWildlife, animal behavior, and adoption.\n\n\n↗ Economics\nIncome, employment, and economic trends.\n\n\n♧ Environment\nClimate, weather, and natural resources.\n\n\n✎ Education\nStudent outcomes and educational trends.\n\n\n⚽ Sports\nAthletics, performance, and recreation."
   },
   {
-    "objectID": "index.html#start-exploring",
-    "href": "index.html#start-exploring",
+    "objectID": "index.html#discover-something-interesting",
+    "href": "index.html#discover-something-interesting",
     "title": "Data for Exploration",
+    "section": "Discover Something Interesting",
+    "text": "Discover Something Interesting\nOur collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.\nBrowse All Datasets →\n:::"
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html",
+    "href": "data/animals/animal_shelter_intakes.html",
+    "title": "Animal Shelter Intakes",
     "section": "",
-    "text": "Browse our growing collection of downloadable datasets, complete with descriptions, variable definitions, and suggestions for statistical exploration."
+    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#overview",
+    "href": "data/animals/animal_shelter_intakes.html#overview",
+    "title": "Animal Shelter Intakes",
+    "section": "",
+    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#data-source",
+    "href": "data/animals/animal_shelter_intakes.html#data-source",
+    "title": "Animal Shelter Intakes",
+    "section": "Data Source",
+    "text": "Data Source\nOrganization: Austin Animal Center\nOriginal dataset: Austin Animal Center Intakes\nGeographic area: Austin, Texas, United States\nNumber of observations: 1,000\nDate range: November 14, 2026 – December 21, 2026\nLicense and reuse information: See the original dataset’s terms and conditions.\n## Download the Data\nDownload the animal shelter intakes dataset\nThe downloadable file is in CSV format and can be imported into R, Excel, or other statistical software."
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#variables",
+    "href": "data/animals/animal_shelter_intakes.html#variables",
+    "title": "Animal Shelter Intakes",
+    "section": "Variables",
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\nanimal_id\nUnique identifier assigned to an animal.\nIdentifier\n\n\ntype\nType of animal.\nCategorical\n\n\nsource_name\nSource associated with the animal’s intake.\nCategorical\n\n\npreviously_spayed_neutered\nWhether the animal was previously spayed or neutered.\nCategorical\n\n\nintake_date\nDate the animal entered the shelter.\nDate\n\n\ndate_of_birth\nRecorded or estimated date of birth.\nDate\n\n\nage_years\nEstimated age of the animal at intake, in years.\nQuantitative"
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
+    "href": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
+    "title": "Animal Shelter Intakes",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nWhat types of animals are most commonly brought to the shelter?\nDoes the distribution of animal intakes vary over time?\nWhat is the distribution of estimated animal ages?\nWhat proportion of animals were previously spayed or neutered?\nDoes the distribution of ages differ between animal types?\nAre there differences in intake sources among animal types?"
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
+    "href": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
+    "title": "Animal Shelter Intakes",
+    "section": "Notes About the Data",
+    "text": "Notes About the Data\n\nAnimal ages are calculated using the recorded date of birth and intake date.\nDates of birth may be estimates rather than verified birth dates.\nMissing values should be treated as unknown rather than interpreted as zero or as a particular category."
   },
   {
     "objectID": "data/health/student-health.html",
@@ -75,19 +124,5 @@
     "title": "About",
     "section": "",
     "text": "About this site"
-  },
-  {
-    "objectID": "index.html#explore-by-subject",
-    "href": "index.html#explore-by-subject",
-    "title": "Data for Exploration",
-    "section": "Explore by Subject",
-    "text": "Explore by Subject\nFind data from the world around us.\n\n\n♥ Health\nHealth, wellness, and medical research.\n\n\n♡ Animals\nWildlife, animal behavior, and adoption.\n\n\n↗ Economics\nIncome, employment, and economic trends.\n\n\n♧ Environment\nClimate, weather, and natural resources.\n\n\n✎ Education\nStudent outcomes and educational trends.\n\n\n⚽ Sports\nAthletics, performance, and recreation."
-  },
-  {
-    "objectID": "index.html#discover-something-interesting",
-    "href": "index.html#discover-something-interesting",
-    "title": "Data for Exploration",
-    "section": "Discover Something Interesting",
-    "text": "Discover Something Interesting\nOur collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.\nBrowse All Datasets →\n:::"
   }
 ]

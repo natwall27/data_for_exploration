@@ -125,3 +125,71 @@ body {
   }
 }
 
+
+/* Dataset card collection */
+
+.dataset-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+.dataset-card {
+  background-color: #E5EFF0;
+  border: 1px solid #D2E2E1;
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.dataset-card:hover {
+  transform: translateY(-3px);
+}
+
+.dataset-card h3 {
+  color: #29475B;
+  font-size: 1.25rem;
+  margin-top: 0;
+}
+
+.dataset-card p {
+  color: #465B6B;
+  line-height: 1.6;
+}
+
+.dataset-card a {
+  color: #285D59;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dataset-card small {
+  display: block;
+  margin-top: 1rem;
+  color: #526477;
+}
+
+/* Keyboard focus */
+
+.dataset-card a:focus-visible {
+  outline: 3px solid #29475B;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* Responsive cards */
+
+@media (max-width: 900px) {
+  .dataset-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .dataset-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

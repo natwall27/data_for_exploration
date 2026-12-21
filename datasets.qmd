@@ -4,8 +4,38 @@ title: "Browse Datasets"
 
 # Explore the Collection
 
-Find datasets by subject area or statistical topic.
+Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.
 
-Our collection includes data suitable for descriptive statistics, data visualization, probability, inference, and regression.
+:::: dataset-grid
+::: {.dataset-card .health}
+### Student Health and Lifestyle
 
-More datasets coming soon!
+Explore health and lifestyle characteristics among high school students.
+
+**Subject:** Health and Education
+
+**Statistical concepts:** Descriptive Statistics, Regression
+
+[View Dataset →](data/health/student-health.qmd)
+
+<small>Example dataset page — data forthcoming</small>
+:::
+::::
+
+## More Datasets Coming Soon
+
+We're building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.
+
+:::: dataset-grid
+::: dataset-card
+### Animal Shelter Intakes
+
+Explore animal intake patterns at Austin Animal Center.
+
+**Subject:** Animals and Society
+
+**Concepts:** Categorical data, distributions, age, and time.
+
+[Explore Dataset](data/animals/animal-shelter-intakes.html)
+:::
+::::

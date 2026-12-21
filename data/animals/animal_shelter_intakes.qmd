@@ -1,0 +1,58 @@
+---
+title: "Animal Shelter Intakes"
+subtitle: "Exploring animal intake patterns at Austin Animal Center"
+---
+
+## Overview
+
+This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.
+
+The dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables.
+
+## Data Source
+
+**Organization:** Austin Animal Center
+
+**Original dataset:** [Austin Animal Center Intakes](https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes/pyqf-r2dc/about_data)
+
+**Geographic area:** Austin, Texas, United States
+
+**Number of observations:** 1,000
+
+**Date range:** November 14, 2026 – December 21, 2026
+
+**License and reuse information:** See the original dataset's terms and conditions.\
+\## Download the Data
+
+[Download the animal shelter intakes dataset](animal-shelter-intakes.csv)
+
+The downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.
+
+## Variables
+
+| Variable | Description | Type |
+|:---|:---|:---|
+| `animal_id` | Unique identifier assigned to an animal. | Identifier |
+| `type` | Type of animal. | Categorical |
+| `source_name` | Source associated with the animal's intake. | Categorical |
+| `previously_spayed_neutered` | Whether the animal was previously spayed or neutered. | Categorical |
+| `intake_date` | Date the animal entered the shelter. | Date |
+| `date_of_birth` | Recorded or estimated date of birth. | Date |
+| `age_years` | Estimated age of the animal at intake, in years. | Quantitative |
+
+## Ideas for Statistical Exploration
+
+Here are some questions you could investigate using this dataset:
+
+- What types of animals are most commonly brought to the shelter?
+- Does the distribution of animal intakes vary over time?
+- What is the distribution of estimated animal ages?
+- What proportion of animals were previously spayed or neutered?
+- Does the distribution of ages differ between animal types?
+- Are there differences in intake sources among animal types?
+
+## Notes About the Data
+
+- Animal ages are calculated using the recorded date of birth and intake date.
+- Dates of birth may be estimates rather than verified birth dates.
+- Missing values should be treated as unknown rather than interpreted as zero or as a particular category.
