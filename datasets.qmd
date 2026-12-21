@@ -1,0 +1,11 @@
+---
+title: "Browse Datasets"
+---
+
+# Explore the Collection
+
+Find datasets by subject area or statistical topic.
+
+Our collection includes data suitable for descriptive statistics, data visualization, probability, inference, and regression.
+
+More datasets coming soon!

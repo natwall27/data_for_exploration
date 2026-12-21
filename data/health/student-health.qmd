@@ -1,0 +1,35 @@
+---
+title: "Student Health and Lifestyle"
+---
+
+## Overview
+
+This dataset explores health and lifestyle characteristics among high school students.
+
+## Data Source
+
+- **Original source:** To be determined
+- **License:** To be verified
+- **Data collection:** To be documented
+
+## Variables
+
+| Variable | Description             | Type         |
+|:---------|:------------------------|:-------------|
+| age      | Student age             | Quantitative |
+| height   | Student height          | Quantitative |
+| weight   | Student weight          | Quantitative |
+| sleep    | Hours of sleep          | Quantitative |
+| activity | Physical activity level | Categorical  |
+
+## Statistical Exploration
+
+Some questions to investigate:
+
+1.  What is the distribution of student ages?
+2.  Is there an association between sleep and physical activity?
+3.  Is there a relationship between height and weight?
+
+## Download
+
+The CSV file will be added here once the dataset has been selected and prepared.

@@ -1,0 +1,30 @@
+
+---
+title: "Data for Exploration"
+---
+
+# Explore Data
+
+Welcome to Data for Exploration, an open collection of
+datasets designed for exploring statistics.
+
+Whether you're learning statistics, teaching a course,
+or simply curious about the world, these datasets provide
+opportunities to investigate questions using data.
+
+## Discover Data
+
+Explore datasets from a variety of subject areas:
+
+- **Health:** Health, wellness, and medical research.
+- **Animals:** Wildlife, animal behavior, and adoption.
+- **Education:** Student outcomes and educational trends.
+- **Economics:** Income, employment, and economic trends.
+- **Environment:** Climate, weather, and natural resources.
+
+## Start Exploring
+
+Browse our growing collection of downloadable datasets,
+complete with descriptions, variable definitions, and
+suggestions for statistical exploration.
+
