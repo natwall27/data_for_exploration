@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://natwall27.github.io/data_for_exploration/datasets.html</loc>
-    <lastmod>2026-12-21T21:31:31.740Z</lastmod>
+    <lastmod>2026-12-21T23:09:36.948Z</lastmod>
   </url>
   <url>
     <loc>https://natwall27.github.io/data_for_exploration/index.html</loc>
     <lastmod>2026-12-21T22:10:43.515Z</lastmod>
+  </url>
+  <url>
+    <loc>https://natwall27.github.io/data_for_exploration/data/animals/animal_shelter_intakes.html</loc>
+    <lastmod>2026-12-21T23:05:16.699Z</lastmod>
   </url>
   <url>
     <loc>https://natwall27.github.io/data_for_exploration/data/health/student-health.html</loc>
