@@ -36,6 +36,6 @@ Explore animal intake patterns at Austin Animal Center.
 
 **Concepts:** Categorical data, distributions, age, and time.
 
-[Explore Dataset](data/animals/animal-shelter-intakes.html)
+[Explore Animal Shelter Intakes](data/animals/animal_shelter_intakes.html)
 :::
 ::::

@@ -24,14 +24,15 @@ The dataset can be used to explore patterns in animal shelter intakes and invest
 **License and reuse information:** See the original dataset's terms and conditions.\
 \## Download the Data
 
-[Download the animal shelter intakes dataset](animal-shelter-intakes.csv)
+[Download the animal shelter intakes dataset](animal_shelter_intakes.csv)
+
 
 The downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.
 
 ## Variables
 
 | Variable | Description | Type |
-|:---|:---|:---|
+|:-----------------------|:-----------------------|:-----------------------|
 | `animal_id` | Unique identifier assigned to an animal. | Identifier |
 | `type` | Type of animal. | Categorical |
 | `source_name` | Source associated with the animal's intake. | Categorical |
