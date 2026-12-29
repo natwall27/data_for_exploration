@@ -24,10 +24,21 @@ The dataset can be used to explore patterns in animal shelter intakes and invest
 **License and reuse information:** See the original dataset's terms and conditions.\
 \## Download the Data
 
+Licensing and Attribution
+
+The original data are publicly accessible through the City of Austin Open Data Portal. However, the portal identifies the dataset's license as unspecified. Permission to redistribute a modified or curated version has not been established.
+
+For this reason, a downloadable version is not currently provided. Please consult the original dataset for access to the source data.
+
+```{=html}
+<!--
+
 [Download the animal shelter intakes dataset](animal_shelter_intakes.csv)
 
-
 The downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.
+
+-->
+```
 
 ## Variables
 
@@ -39,7 +50,7 @@ The downloadable file is in CSV format and can be imported into R, Excel, or oth
 | `previously_spayed_neutered` | Whether the animal was previously spayed or neutered. | Categorical |
 | `intake_date` | Date the animal entered the shelter. | Date |
 | `date_of_birth` | Recorded or estimated date of birth. | Date |
-| `age_years` | Estimated age of the animal at intake, in years. | Quantitative |
+| `age_years` | Estimated age of the animal at intake, in years. | Numerical |
 
 ## Ideas for Statistical Exploration
 

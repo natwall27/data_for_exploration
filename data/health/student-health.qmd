@@ -14,13 +14,13 @@ This dataset explores health and lifestyle characteristics among high school stu
 
 ## Variables
 
-| Variable | Description             | Type         |
-|:---------|:------------------------|:-------------|
-| age      | Student age             | Quantitative |
-| height   | Student height          | Quantitative |
-| weight   | Student weight          | Quantitative |
-| sleep    | Hours of sleep          | Quantitative |
-| activity | Physical activity level | Categorical  |
+| Variable | Description             | Type        |
+|:---------|:------------------------|:------------|
+| age      | Student age             | Numerical   |
+| height   | Student height          | Numerical   |
+| weight   | Student weight          | Numerical   |
+| sleep    | Hours of sleep          | Numerical   |
+| activity | Physical activity level | Categorical |
 
 ## Statistical Exploration
 

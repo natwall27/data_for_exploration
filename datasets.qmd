@@ -6,6 +6,8 @@ title: "Browse Datasets"
 
 Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.
 
+```{=html}
+<!--
 :::: dataset-grid
 ::: {.dataset-card .health}
 ### Student Health and Lifestyle
@@ -21,10 +23,8 @@ Explore health and lifestyle characteristics among high school students.
 <small>Example dataset page — data forthcoming</small>
 :::
 ::::
-
-## More Datasets Coming Soon
-
-We're building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.
+ -->
+```
 
 :::: dataset-grid
 ::: dataset-card
@@ -39,3 +39,17 @@ Explore animal intake patterns at Austin Animal Center.
 [Explore Animal Shelter Intakes](data/animals/animal_shelter_intakes.html)
 :::
 ::::
+
+::: dataset-card
+### Daily Calorie Supply: 1974 vs. 2024
+
+Explore changes in daily calorie supply per person across 140 countries and territories over 50 years.
+
+**Topics:** Food, Nutrition, Global Health
+
+[Explore this dataset](data/food/calorie_supply_1974_2024.html)
+:::
+
+## More Datasets Coming Soon
+
+We're building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.
