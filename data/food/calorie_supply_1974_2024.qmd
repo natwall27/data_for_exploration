@@ -1,0 +1,109 @@
+---
+title: "Daily Calorie Supply: 1974 vs. 2024"
+description: "A comparison of daily calorie supply per person across countries and territories in 1974 and 2024."
+---
+
+## Overview
+
+How has the amount of food energy available per person changed around the world?
+
+This dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.
+
+The variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.
+
+### At a glance
+
+- **Observations:** 140 countries and territories
+- **Time periods:** 1974 and 2024
+- **Variables:** 5
+- **Unit of measurement:** Kilocalories per person per day
+- **Data type:** Paired quantitative data
+
+## Data Source and Licensing
+
+**Original source:** [Our World in Data – Daily supply of calories per person](https://ourworldindata.org/grapher/daily-per-capita-caloric-supply).
+
+The data are based primarily on Food and Agriculture Organization of the United Nations (FAO) Food Balances data. Our World in Data combines data from the old and new FAOSTAT Food Balances methodologies for observations after 1960.
+
+The original OWID dataset also incorporates historical estimates from published research and other sources. See the [original chart's metadata](https://ourworldindata.org/grapher/daily-per-capita-caloric-supply.metadata.json) for detailed source and processing information.
+
+**Attribution:**
+
+Food and Agriculture Organization of the United Nations (2026); Harris et al. (2015); Floud et al. (2011); Jonsson (1998); Grigg (1995); Fogel (2004); Food and Agriculture Organization of the United Nations (2000); Food and Agriculture Organization of the United Nations (1949); USDA Economic Research Service (ERS) (2015) – with major processing by Our World in Data.
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+The processed data may be shared and adapted with appropriate attribution. See the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+
+## Download the Data
+
+[Download the CSV file](calorie_supply_1974_2024.csv)
+
+The dataset contains one observation per country or territory. Only entities with available observations in both 1974 and 2024 are included.
+
+## Variables
+
+| Variable | Description | Type |
+|:---|:---|:---|
+| `country` | Country or territory name | Categorical |
+| `code` | Three-letter country or territory code | Categorical |
+| `calories_1974` | Daily calorie supply per person in 1974 | Numerical |
+| `calories_2024` | Daily calorie supply per person in 2024 | Numerical |
+| `change` | Difference between 2024 and 1974 calorie supply | Numerical |
+
+The `change` variable is calculated as:
+
+\[ \text{change} = \text{calories}*{2024} -* \text{calories}{1974} \]
+
+A positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease.
+
+## Ideas for Statistical Exploration
+
+Here are some questions that can be explored using this dataset.
+
+### Comparing distributions
+
+- How does the distribution of daily calorie supply across countries compare between 1974 and 2024?
+- Compare the means, medians, and standard deviations for the two years.
+- Create side-by-side boxplots to visualize differences in the distributions.
+
+### Examining changes
+
+- What is the distribution of the change in daily calorie supply?
+- What are the mean and median changes?
+- How many countries or territories experienced an increase? How many experienced a decrease?
+- Are there any unusually large increases or decreases?
+
+### Exploring relationships
+
+- Create a scatterplot of 1974 calorie supply versus 2024 calorie supply.
+- Is there an association between calorie supply in 1974 and calorie supply in 2024?
+- Do entities with lower calorie supply in 1974 tend to have larger increases?
+
+## Notes and Limitations
+
+**Calorie supply is not the same as calorie consumption.**
+
+The measure represents the amount of food available for consumption per person. It does not account for food wasted by consumers and therefore may overstate actual calorie consumption.
+
+**The data do not measure individual diets.**
+
+Each observation represents an average for a country or territory. It does not describe differences among individuals or groups within that population.
+
+**The dataset includes countries and territories.**
+
+The 140 observations should not necessarily be interpreted as 140 independent countries. Some observations may represent territories or other geographic entities.
+
+**Only entities with data in both years are included.**
+
+This dataset excludes entities without an observation in either 1974 or 2024. Consequently, the countries and territories represented may not reflect the entire world.
+
+**Data processing and methodology.**
+
+The original OWID dataset combines the old and new FAOSTAT Food Balances methodologies. Although both selected years are after 1960, users should consult the original source documentation when interpreting long-term comparisons.
+
+------------------------------------------------------------------------
+
+## Citation
+
+Our World in Data. (2026). *Daily supply of calories per person*. Based on data from the Food and Agriculture Organization of the United Nations and other sources. <https://ourworldindata.org/grapher/daily-per-capita-caloric-supply>.

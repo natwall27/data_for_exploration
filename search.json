@@ -4,14 +4,14 @@
     "href": "datasets.html",
     "title": "Browse Datasets",
     "section": "",
-    "text": "Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.\n\n\n\nExplore health and lifestyle characteristics among high school students.\nSubject: Health and Education\nStatistical concepts: Descriptive Statistics, Regression\nView Dataset →\nExample dataset page — data forthcoming\n\n\n\n\nWe’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Animal Shelter Intakes"
+    "text": "Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.\n\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Animal Shelter Intakes\n\n\n\n\nExplore changes in daily calorie supply per person across 140 countries and territories over 50 years.\nTopics: Food, Nutrition, Global Health\nExplore this dataset\n\n\n\nWe’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more."
   },
   {
     "objectID": "datasets.html#more-datasets-coming-soon",
     "href": "datasets.html#more-datasets-coming-soon",
     "title": "Browse Datasets",
     "section": "",
-    "text": "We’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Animal Shelter Intakes"
+    "text": "We’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more."
   },
   {
     "objectID": "index.html",
@@ -25,7 +25,7 @@
     "href": "index.html#explore-by-subject",
     "title": "Data for Exploration",
     "section": "Explore by Subject",
-    "text": "Explore by Subject\nFind data from the world around us.\n\n\n♥ Health\nHealth, wellness, and medical research.\n\n\n♡ Animals\nWildlife, animal behavior, and adoption.\n\n\n↗ Economics\nIncome, employment, and economic trends.\n\n\n♧ Environment\nClimate, weather, and natural resources.\n\n\n✎ Education\nStudent outcomes and educational trends.\n\n\n⚽ Sports\nAthletics, performance, and recreation."
+    "text": "Explore by Subject\nFind data from the world around us.\n\n\n♥ Health\nHealth, wellness, and medical research.\n\n\n♡ Animals\nWildlife, animal behavior, and adoption.\nExplore Animal Shelter Intakes\n\n\n↗ Economics\nIncome, employment, and economic trends.\n\n\n♧ Environment\nClimate, weather, and natural resources.\n\n\n✎ Education\nStudent outcomes and educational trends.\n\n\n⚽ Sports\nAthletics, performance, and recreation."
   },
   {
     "objectID": "index.html#discover-something-interesting",
@@ -33,6 +33,90 @@
     "title": "Data for Exploration",
     "section": "Discover Something Interesting",
     "text": "Discover Something Interesting\nOur collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.\nBrowse All Datasets →\n:::"
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html",
+    "href": "data/food/calorie_supply_1974_2024.html",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "",
+    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#overview",
+    "href": "data/food/calorie_supply_1974_2024.html#overview",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "",
+    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
+    "href": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Data Source and Licensing",
+    "text": "Data Source and Licensing\nOriginal source: Our World in Data – Daily supply of calories per person.\nThe data are based primarily on Food and Agriculture Organization of the United Nations (FAO) Food Balances data. Our World in Data combines data from the old and new FAOSTAT Food Balances methodologies for observations after 1960.\nThe original OWID dataset also incorporates historical estimates from published research and other sources. See the original chart’s metadata for detailed source and processing information.\nAttribution:\nFood and Agriculture Organization of the United Nations (2026); Harris et al. (2015); Floud et al. (2011); Jonsson (1998); Grigg (1995); Fogel (2004); Food and Agriculture Organization of the United Nations (2000); Food and Agriculture Organization of the United Nations (1949); USDA Economic Research Service (ERS) (2015) – with major processing by Our World in Data.\nLicense: Creative Commons Attribution 4.0 International (CC BY 4.0).\nThe processed data may be shared and adapted with appropriate attribution. See the CC BY 4.0 license."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#download-the-data",
+    "href": "data/food/calorie_supply_1974_2024.html#download-the-data",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Download the Data",
+    "text": "Download the Data\nDownload the CSV file\nThe dataset contains one observation per country or territory. Only entities with available observations in both 1974 and 2024 are included."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#variables",
+    "href": "data/food/calorie_supply_1974_2024.html#variables",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Variables",
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\ncountry\nCountry or territory name\nCategorical\n\n\ncode\nThree-letter country or territory code\nCategorical\n\n\ncalories_1974\nDaily calorie supply per person in 1974\nNumerical\n\n\ncalories_2024\nDaily calorie supply per person in 2024\nNumerical\n\n\nchange\nDifference between 2024 and 1974 calorie supply\nNumerical\n\n\n\nThe change variable is calculated as:\n[ = {2024} - ]\nA positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
+    "href": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\nHere are some questions that can be explored using this dataset.\n\nComparing distributions\n\nHow does the distribution of daily calorie supply across countries compare between 1974 and 2024?\nCompare the means, medians, and standard deviations for the two years.\nCreate side-by-side boxplots to visualize differences in the distributions.\n\n\n\nExamining changes\n\nWhat is the distribution of the change in daily calorie supply?\nWhat are the mean and median changes?\nHow many countries or territories experienced an increase? How many experienced a decrease?\nAre there any unusually large increases or decreases?\n\n\n\nExploring relationships\n\nCreate a scatterplot of 1974 calorie supply versus 2024 calorie supply.\nIs there an association between calorie supply in 1974 and calorie supply in 2024?\nDo entities with lower calorie supply in 1974 tend to have larger increases?"
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
+    "href": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Notes and Limitations",
+    "text": "Notes and Limitations\nCalorie supply is not the same as calorie consumption.\nThe measure represents the amount of food available for consumption per person. It does not account for food wasted by consumers and therefore may overstate actual calorie consumption.\nThe data do not measure individual diets.\nEach observation represents an average for a country or territory. It does not describe differences among individuals or groups within that population.\nThe dataset includes countries and territories.\nThe 140 observations should not necessarily be interpreted as 140 independent countries. Some observations may represent territories or other geographic entities.\nOnly entities with data in both years are included.\nThis dataset excludes entities without an observation in either 1974 or 2024. Consequently, the countries and territories represented may not reflect the entire world.\nData processing and methodology.\nThe original OWID dataset combines the old and new FAOSTAT Food Balances methodologies. Although both selected years are after 1960, users should consult the original source documentation when interpreting long-term comparisons."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#citation",
+    "href": "data/food/calorie_supply_1974_2024.html#citation",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Citation",
+    "text": "Citation\nOur World in Data. (2026). Daily supply of calories per person. Based on data from the Food and Agriculture Organization of the United Nations and other sources. https://ourworldindata.org/grapher/daily-per-capita-caloric-supply."
+  },
+  {
+    "objectID": "dataset_template.html#data-source",
+    "href": "dataset_template.html#data-source",
+    "title": "title",
+    "section": "Data Source",
+    "text": "Data Source\nOrganization:\nOriginal dataset: name\nGeographic area:\nNumber of observations:\nDate range:\nLicense and reuse information:\n# Download the Data\nDownload name dataset\nThe downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.\n–&gt; ```"
+  },
+  {
+    "objectID": "dataset_template.html#variables",
+    "href": "dataset_template.html#variables",
+    "title": "title",
+    "section": "Variables",
+    "text": "Variables\n\n\n\nVariable\nDescription\nType\n\n\n\n\nname\ndesription.\nType"
+  },
+  {
+    "objectID": "dataset_template.html#ideas-for-statistical-exploration",
+    "href": "dataset_template.html#ideas-for-statistical-exploration",
+    "title": "title",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nquestion?"
+  },
+  {
+    "objectID": "dataset_template.html#notes-about-the-data",
+    "href": "dataset_template.html#notes-about-the-data",
+    "title": "title",
+    "section": "Notes About the Data",
+    "text": "Notes About the Data"
   },
   {
     "objectID": "data/animals/animal_shelter_intakes.html",
@@ -53,14 +137,14 @@
     "href": "data/animals/animal_shelter_intakes.html#data-source",
     "title": "Animal Shelter Intakes",
     "section": "Data Source",
-    "text": "Data Source\nOrganization: Austin Animal Center\nOriginal dataset: Austin Animal Center Intakes\nGeographic area: Austin, Texas, United States\nNumber of observations: 1,000\nDate range: November 14, 2026 – December 21, 2026\nLicense and reuse information: See the original dataset’s terms and conditions.\n## Download the Data\nDownload the animal shelter intakes dataset\nThe downloadable file is in CSV format and can be imported into R, Excel, or other statistical software."
+    "text": "Data Source\nOrganization: Austin Animal Center\nOriginal dataset: Austin Animal Center Intakes\nGeographic area: Austin, Texas, United States\nNumber of observations: 1,000\nDate range: November 14, 2026 – December 21, 2026\nLicense and reuse information: See the original dataset’s terms and conditions.\n## Download the Data\nLicensing and Attribution\nThe original data are publicly accessible through the City of Austin Open Data Portal. However, the portal identifies the dataset’s license as unspecified. Permission to redistribute a modified or curated version has not been established.\nFor this reason, a downloadable version is not currently provided. Please consult the original dataset for access to the source data."
   },
   {
     "objectID": "data/animals/animal_shelter_intakes.html#variables",
     "href": "data/animals/animal_shelter_intakes.html#variables",
     "title": "Animal Shelter Intakes",
     "section": "Variables",
-    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\nanimal_id\nUnique identifier assigned to an animal.\nIdentifier\n\n\ntype\nType of animal.\nCategorical\n\n\nsource_name\nSource associated with the animal’s intake.\nCategorical\n\n\npreviously_spayed_neutered\nWhether the animal was previously spayed or neutered.\nCategorical\n\n\nintake_date\nDate the animal entered the shelter.\nDate\n\n\ndate_of_birth\nRecorded or estimated date of birth.\nDate\n\n\nage_years\nEstimated age of the animal at intake, in years.\nQuantitative"
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\nanimal_id\nUnique identifier assigned to an animal.\nIdentifier\n\n\ntype\nType of animal.\nCategorical\n\n\nsource_name\nSource associated with the animal’s intake.\nCategorical\n\n\npreviously_spayed_neutered\nWhether the animal was previously spayed or neutered.\nCategorical\n\n\nintake_date\nDate the animal entered the shelter.\nDate\n\n\ndate_of_birth\nRecorded or estimated date of birth.\nDate\n\n\nage_years\nEstimated age of the animal at intake, in years.\nNumerical"
   },
   {
     "objectID": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
@@ -102,7 +186,7 @@
     "href": "data/health/student-health.html#variables",
     "title": "Student Health and Lifestyle",
     "section": "Variables",
-    "text": "Variables\n\n\n\nVariable\nDescription\nType\n\n\n\n\nage\nStudent age\nQuantitative\n\n\nheight\nStudent height\nQuantitative\n\n\nweight\nStudent weight\nQuantitative\n\n\nsleep\nHours of sleep\nQuantitative\n\n\nactivity\nPhysical activity level\nCategorical"
+    "text": "Variables\n\n\n\nVariable\nDescription\nType\n\n\n\n\nage\nStudent age\nNumerical\n\n\nheight\nStudent height\nNumerical\n\n\nweight\nStudent weight\nNumerical\n\n\nsleep\nHours of sleep\nNumerical\n\n\nactivity\nPhysical activity level\nCategorical"
   },
   {
     "objectID": "data/health/student-health.html#statistical-exploration",
