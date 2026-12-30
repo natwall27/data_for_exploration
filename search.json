@@ -67,7 +67,7 @@
     "href": "data/food/calorie_supply_1974_2024.html#variables",
     "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "Variables",
-    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\ncountry\nCountry or territory name\nCategorical\n\n\ncode\nThree-letter country or territory code\nCategorical\n\n\ncalories_1974\nDaily calorie supply per person in 1974\nNumerical\n\n\ncalories_2024\nDaily calorie supply per person in 2024\nNumerical\n\n\nchange\nDifference between 2024 and 1974 calorie supply\nNumerical\n\n\n\nThe change variable is calculated as:\n[ = {2024} - ]\nA positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease."
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\ncountry\nCountry or territory name\nCategorical\n\n\ncode\nThree-letter country or territory code\nCategorical\n\n\ncalories_1974\nDaily calorie supply per person in 1974\nNumerical\n\n\ncalories_2024\nDaily calorie supply per person in 2024\nNumerical\n\n\nchange\nDifference between 2024 and 1974 calorie supply\nNumerical\n\n\n\nThe change variable is calculated as:\nchange = calories_2024 - calories_1974\nA positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease."
   },
   {
     "objectID": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
