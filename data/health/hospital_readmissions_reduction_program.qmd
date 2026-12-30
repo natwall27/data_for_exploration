@@ -1,0 +1,114 @@
+## Understanding the Data
+
+### Unit of Observation
+
+Each row represents one hospital's result for one readmission measure. The dataset contains 18,330 hospital-measure records representing 3,055 unique hospitals.
+
+Because hospitals can report results for multiple measures, a hospital may appear in several rows.
+
+### Readmission Measures
+
+The dataset includes six measures:
+
+| Measure Code           | Description                                |
+|------------------------|--------------------------------------------|
+| READM-30-AMI-HRRP      | Acute myocardial infarction (heart attack) |
+| READM-30-CABG-HRRP     | Coronary artery bypass graft surgery       |
+| READM-30-COPD-HRRP     | Chronic obstructive pulmonary disease      |
+| READM-30-HF-HRRP       | Heart failure                              |
+| READM-30-HIP-KNEE-HRRP | Hip and knee replacement                   |
+| READM-30-PN-HRRP       | Pneumonia                                  |
+
+These measures represent different patient populations and medical conditions. Comparisons across measures should be made carefully.
+
+### Variables
+
+| Variable | Description |
+|------------------------------------|------------------------------------|
+| `Facility.Name` | Name of the hospital |
+| `Facility.ID` | CMS identification number for the hospital |
+| `State` | State where the hospital is located |
+| `Measure.Name` | CMS code identifying the readmission measure |
+| `Number.of.Discharges` | Number of eligible hospital discharges for the measure |
+| `Footnote` | CMS footnote code associated with the reported result, when applicable |
+| `Excess.Readmission.Ratio` | Ratio comparing predicted readmissions with expected readmissions after risk adjustment |
+| `Predicted.Readmission.Rate` | Predicted readmission rate for the hospital |
+| `Expected.Readmission.Rate` | Expected readmission rate based on the risk-adjustment model |
+| `Number.of.Readmissions` | Number of reported readmissions, when available |
+| `Start.Date` | Beginning of the measurement period |
+| `End.Date` | End of the measurement period |
+| `footnote_description` | Explanation of the CMS footnote code |
+
+### Key Variable: Excess Readmission Ratio
+
+The Excess Readmission Ratio compares a hospital's predicted readmission rate with its expected readmission rate after risk adjustment.
+
+- A ratio **greater than 1** indicates more readmissions than expected.
+- A ratio **less than 1** indicates fewer readmissions than expected.
+- A ratio **equal to 1** indicates readmissions equal to the expected rate.
+
+The ratio is not a raw percentage or the proportion of patients readmitted.
+
+### Footnotes and Missing Data
+
+CMS uses footnote codes to explain why certain results may be unavailable or require special interpretation. The prepared dataset includes a `footnote_description` variable to make these codes easier to understand.
+
+| Footnote | Description |
+|------------------------------------|------------------------------------|
+| 1 | The number of cases/patients is too few to report. |
+| 5 | Results are not available for this reporting period. |
+| 7 | No cases met the criteria for this measure. |
+| 29 | This measure was calculated using partial performance period data due to a CMS-approved exception. |
+
+Some values in the original CMS data are reported as `N/A` or `Too Few to Report`. These values should not be interpreted as zero.
+
+- **N/A:** A value is unavailable.
+- **Too Few to Report:** CMS did not report the readmission count.
+- **Blank footnote:** No footnote code was assigned. This does not necessarily indicate missing data.
+
+The footnote codes and the values in `Number.of.Readmissions` provide different types of information. Students should examine both when interpreting the dataset.
+
+## Ideas for Statistical Exploration
+
+The Hospital Readmissions Reduction Program dataset offers opportunities to explore quantitative and categorical data, compare distributions, and investigate differences among hospitals.
+
+### Comparing Hospitals Across States
+
+Choose one readmission measure and investigate how Excess Readmission Ratios vary across states.
+
+Possible questions:
+
+- How do the distributions of Excess Readmission Ratios compare across selected states?
+- Which states have the highest and lowest median Excess Readmission Ratios?
+- How does variability differ across states?
+- Are there unusual observations or potential outliers?
+
+**Possible graphs:** Side-by-side boxplots or histograms.
+
+### Comparing Readmission Ratios to the Expected Level
+
+An Excess Readmission Ratio of 1 represents the expected readmission level.
+
+- What proportion of hospitals in each state have a ratio greater than 1?
+- How do these proportions compare across states?
+- Are there noticeable differences among states?
+
+**Possible graphs:** Bar graphs of proportions.
+
+### Exploring Variation Among Hospitals
+
+Investigate how much hospital results vary within a state.
+
+- Which states have the greatest variability in Excess Readmission Ratios?
+- Are states with similar medians also similar in variability?
+- How do the means and medians compare?
+
+**Possible numerical summaries:** Mean, median, standard deviation, and interquartile range.
+
+### Important Considerations
+
+- Each observation represents a hospital-measure combination, not an individual patient.
+- Compare the same readmission measure across states.
+- States have different numbers of hospitals, so sample sizes will vary.
+- Only use reported numerical Excess Readmission Ratios when calculating summary statistics.
+- Differences in readmission ratios do not, by themselves, establish differences in hospital quality or explain why those differences occur.
