@@ -4,7 +4,7 @@
     "href": "datasets.html",
     "title": "Browse Datasets",
     "section": "",
-    "text": "Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.\n\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Animal Shelter Intakes\n\n\n\n\nExplore changes in daily calorie supply per person across 140 countries and territories over 50 years.\nTopics: Food, Nutrition, Global Health\nExplore this dataset\n\n\n\nWe’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more."
+    "text": "Discover real-world datasets from a variety of subjects. Each dataset includes documentation, information about its source, and opportunities for statistical exploration.\n\n\n\n\nExplore animal intake patterns at Austin Animal Center.\nSubject: Animals and Society\nConcepts: Categorical data, distributions, age, and time.\nExplore Animal Shelter Intakes\n\n\n\n\nExplore changes in daily calorie supply per person across 140 countries and territories over 50 years.\nTopics: Food, Nutrition, Global Health\nExplore this dataset\n\n\n\nExplore an inventory of 137 technologies related to energy efficiency and resource savings across livestock, fertilization, greenhouses, and crop innovations.\nTopics: Agriculture, Energy, Sustainability\nExplore this dataset\n\n\n\nWe’re building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more."
   },
   {
     "objectID": "datasets.html#more-datasets-coming-soon",
@@ -89,6 +89,62 @@
     "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "Citation",
     "text": "Citation\nOur World in Data. (2026). Daily supply of calories per person. Based on data from the Food and Agriculture Organization of the United Nations and other sources. https://ourworldindata.org/grapher/daily-per-capita-caloric-supply."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "",
+    "text": "This dataset is an inventory of energy-saving technologies identified for use in agriculture. It contains 137 technology records across four sectors: livestock, fertilization, greenhouses, and crop innovations.\nThe records describe technologies, their providers and purposes, and information compiled about reported costs, energy use, potential savings, expected lifetime, and supporting evidence. The data are technology-level records, not observations from a sample of farms."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#overview",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#overview",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "",
+    "text": "This dataset is an inventory of energy-saving technologies identified for use in agriculture. It contains 137 technology records across four sectors: livestock, fertilization, greenhouses, and crop innovations.\nThe records describe technologies, their providers and purposes, and information compiled about reported costs, energy use, potential savings, expected lifetime, and supporting evidence. The data are technology-level records, not observations from a sample of farms."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#data-source-and-licensing",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#data-source-and-licensing",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Data Source and Licensing",
+    "text": "Data Source and Licensing\nOriginal source: Petropoulou, A. S., & Konstantinos Nychas. (2026). EU-wide database on the energy-saving technologies [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25290619\nProject context: The database was developed as part of the AgEnRes project (Analysing of Fossil-Energy Dependence in Agriculture to Increase Resilience against Input Price Fluctuations), funded by the European Union through the Horizon Europe Research and Innovation Programme (Grant Agreement No. 101136474). The workbook identifies the Agricultural University of Athens as responsible for development, compilation, and verification.\nLicense: Creative Commons Attribution 4.0 International (CC BY 4.0). See the CC BY 4.0 license.\nAttribution: Petropoulou, A. S., & Konstantinos Nychas (2026), EU-wide database on the energy-saving technologies, Zenodo, https://doi.org/10.5281/zenodo.25290619.\nData for Exploration provides a curated CSV derived from the workbook’s “Harmonized Database” sheet. Three rows without a Technology ID were excluded, leaving 137 records. Column names were standardized to lowercase snake_case. The original workbook is also provided below. These are the only changes made for this student-facing version."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#downloads",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#downloads",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Downloads",
+    "text": "Downloads\n\nDownload the curated CSV\nDownload the original Excel workbook"
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#variables",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#variables",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Variables",
+    "text": "Variables\nThe curated CSV contains 39 columns. The main groups of variables include:\n\n\n\n\n\n\n\nVariable group\nExamples\n\n\n\n\nIdentification and classification\ntechnology_id, sector, list_of_innovations, purpose\n\n\nTechnology and provider\ntechnology_name, provider, description, keywords, website\n\n\nCosts and equipment lifetime\nreported_cost_eur, depreciation_rate, maintenance_rate, expected_lifetime_years\n\n\nEnergy information\nfuel_energy_carrier, energy_consumption_kwh, fuel_saving, energy_saving, energy_generation_kwh\n\n\nOther reported outcomes\nyield_increase, fertilization_savings, pesticide_savings, labor_saving, feed_waste_saving\n\n\nSupporting information\nReference fields, livestock_type, scale_of_farm, extra_info, evidence_basis\n\n\n\nThe CSV retains the source workbook’s reported values and reference fields. Some values are numeric, while others are ranges, text descriptions, dashes, or blank entries. They have not been converted into a common measurement scale."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#ideas-for-statistical-exploration",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#ideas-for-statistical-exploration",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\n\nCreate a frequency table or bar chart showing the number of technologies in each sector.\nCompare the types of technologies or purposes represented across sectors.\nExamine how often cost, energy consumption, or energy-saving information is reported.\nExplore the distribution of reported expected lifetimes, after checking and cleaning the values.\nClassify the evidence basis and compare the frequency of different evidence categories.\nInvestigate missingness: which variables are most often reported, and does reporting differ by sector?"
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#notes-and-limitations",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#notes-and-limitations",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Notes and Limitations",
+    "text": "Notes and Limitations\n\nNot a representative sample of farms: Each row represents a technology, not an individual farm, farmer, or installation. The records should not be treated as a random or representative sample of agricultural operations in Europe.\nReported values are heterogeneous: Cost, energy consumption, savings, and lifetime fields may contain numbers, ranges, text, or missing values. Definitions, units, and contexts may differ across technologies. These fields should not be compared directly without careful cleaning and verification.\nSome values are estimates: The workbook states that where manufacturer-specific information was unavailable, some values may have been derived from scientific literature, comparable technologies, or estimation methods. Such values are indicative, not necessarily manufacturer-confirmed.\nInformation can change: The workbook reports that the latest verification was completed on October 21, 2026. Prices, specifications, and performance may have changed since then.\nCheck original references: Users should consult the cited sources and verify technical and financial details with technology providers before making investment or operational decisions.\nGeographic interpretation: Although the database is described as EU-wide, individual records should not be interpreted as observations from every EU country. The harmonized sheet does not provide a consistent country-of-observation variable for all records."
+  },
+  {
+    "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html#citation",
+    "href": "data/agriculture-energy/agricultural_energy_saving_technologies.html#citation",
+    "title": "Agricultural Energy-Saving Technologies",
+    "section": "Citation",
+    "text": "Citation\nPetropoulou, A. S., & Konstantinos Nychas. (2026). EU-wide database on the energy-saving technologies [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25290619"
   },
   {
     "objectID": "dataset_template.html#data-source",
