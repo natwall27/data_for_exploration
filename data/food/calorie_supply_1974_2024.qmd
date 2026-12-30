@@ -53,7 +53,9 @@ The dataset contains one observation per country or territory. Only entities wit
 
 The `change` variable is calculated as:
 
-\[ \text{change} = \text{calories}*{2024} -* \text{calories}{1974} \]
+``` r
+change = calories_2024 - calories_1974
+```
 
 A positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease.
 
