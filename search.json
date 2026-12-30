@@ -35,60 +35,95 @@
     "text": "Discover Something Interesting\nOur collection brings together real-world data that can be used to explore statistical concepts, test hypotheses, and investigate relationships.\nBrowse All Datasets →\n:::"
   },
   {
-    "objectID": "data/food/calorie_supply_1974_2024.html",
-    "href": "data/food/calorie_supply_1974_2024.html",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "objectID": "data/health/hospital_readmissions_reduction_program.html",
+    "href": "data/health/hospital_readmissions_reduction_program.html",
+    "title": "Data for Exploration",
     "section": "",
-    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
+    "text": "Each row represents one hospital’s result for one readmission measure. The dataset contains 18,330 hospital-measure records representing 3,055 unique hospitals.\nBecause hospitals can report results for multiple measures, a hospital may appear in several rows.\n\n\n\nThe dataset includes six measures:\n\n\n\nMeasure Code\nDescription\n\n\n\n\nREADM-30-AMI-HRRP\nAcute myocardial infarction (heart attack)\n\n\nREADM-30-CABG-HRRP\nCoronary artery bypass graft surgery\n\n\nREADM-30-COPD-HRRP\nChronic obstructive pulmonary disease\n\n\nREADM-30-HF-HRRP\nHeart failure\n\n\nREADM-30-HIP-KNEE-HRRP\nHip and knee replacement\n\n\nREADM-30-PN-HRRP\nPneumonia\n\n\n\nThese measures represent different patient populations and medical conditions. Comparisons across measures should be made carefully.\n\n\n\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nFacility.Name\nName of the hospital\n\n\nFacility.ID\nCMS identification number for the hospital\n\n\nState\nState where the hospital is located\n\n\nMeasure.Name\nCMS code identifying the readmission measure\n\n\nNumber.of.Discharges\nNumber of eligible hospital discharges for the measure\n\n\nFootnote\nCMS footnote code associated with the reported result, when applicable\n\n\nExcess.Readmission.Ratio\nRatio comparing predicted readmissions with expected readmissions after risk adjustment\n\n\nPredicted.Readmission.Rate\nPredicted readmission rate for the hospital\n\n\nExpected.Readmission.Rate\nExpected readmission rate based on the risk-adjustment model\n\n\nNumber.of.Readmissions\nNumber of reported readmissions, when available\n\n\nStart.Date\nBeginning of the measurement period\n\n\nEnd.Date\nEnd of the measurement period\n\n\nfootnote_description\nExplanation of the CMS footnote code\n\n\n\n\n\n\nThe Excess Readmission Ratio compares a hospital’s predicted readmission rate with its expected readmission rate after risk adjustment.\n\nA ratio greater than 1 indicates more readmissions than expected.\nA ratio less than 1 indicates fewer readmissions than expected.\nA ratio equal to 1 indicates readmissions equal to the expected rate.\n\nThe ratio is not a raw percentage or the proportion of patients readmitted.\n\n\n\nCMS uses footnote codes to explain why certain results may be unavailable or require special interpretation. The prepared dataset includes a footnote_description variable to make these codes easier to understand.\n\n\n\n\n\n\n\nFootnote\nDescription\n\n\n\n\n1\nThe number of cases/patients is too few to report.\n\n\n5\nResults are not available for this reporting period.\n\n\n7\nNo cases met the criteria for this measure.\n\n\n29\nThis measure was calculated using partial performance period data due to a CMS-approved exception.\n\n\n\nSome values in the original CMS data are reported as N/A or Too Few to Report. These values should not be interpreted as zero.\n\nN/A: A value is unavailable.\nToo Few to Report: CMS did not report the readmission count.\nBlank footnote: No footnote code was assigned. This does not necessarily indicate missing data.\n\nThe footnote codes and the values in Number.of.Readmissions provide different types of information. Students should examine both when interpreting the dataset."
   },
   {
-    "objectID": "data/food/calorie_supply_1974_2024.html#overview",
-    "href": "data/food/calorie_supply_1974_2024.html#overview",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "objectID": "data/health/hospital_readmissions_reduction_program.html#understanding-the-data",
+    "href": "data/health/hospital_readmissions_reduction_program.html#understanding-the-data",
+    "title": "Data for Exploration",
     "section": "",
-    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
+    "text": "Each row represents one hospital’s result for one readmission measure. The dataset contains 18,330 hospital-measure records representing 3,055 unique hospitals.\nBecause hospitals can report results for multiple measures, a hospital may appear in several rows.\n\n\n\nThe dataset includes six measures:\n\n\n\nMeasure Code\nDescription\n\n\n\n\nREADM-30-AMI-HRRP\nAcute myocardial infarction (heart attack)\n\n\nREADM-30-CABG-HRRP\nCoronary artery bypass graft surgery\n\n\nREADM-30-COPD-HRRP\nChronic obstructive pulmonary disease\n\n\nREADM-30-HF-HRRP\nHeart failure\n\n\nREADM-30-HIP-KNEE-HRRP\nHip and knee replacement\n\n\nREADM-30-PN-HRRP\nPneumonia\n\n\n\nThese measures represent different patient populations and medical conditions. Comparisons across measures should be made carefully.\n\n\n\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nFacility.Name\nName of the hospital\n\n\nFacility.ID\nCMS identification number for the hospital\n\n\nState\nState where the hospital is located\n\n\nMeasure.Name\nCMS code identifying the readmission measure\n\n\nNumber.of.Discharges\nNumber of eligible hospital discharges for the measure\n\n\nFootnote\nCMS footnote code associated with the reported result, when applicable\n\n\nExcess.Readmission.Ratio\nRatio comparing predicted readmissions with expected readmissions after risk adjustment\n\n\nPredicted.Readmission.Rate\nPredicted readmission rate for the hospital\n\n\nExpected.Readmission.Rate\nExpected readmission rate based on the risk-adjustment model\n\n\nNumber.of.Readmissions\nNumber of reported readmissions, when available\n\n\nStart.Date\nBeginning of the measurement period\n\n\nEnd.Date\nEnd of the measurement period\n\n\nfootnote_description\nExplanation of the CMS footnote code\n\n\n\n\n\n\nThe Excess Readmission Ratio compares a hospital’s predicted readmission rate with its expected readmission rate after risk adjustment.\n\nA ratio greater than 1 indicates more readmissions than expected.\nA ratio less than 1 indicates fewer readmissions than expected.\nA ratio equal to 1 indicates readmissions equal to the expected rate.\n\nThe ratio is not a raw percentage or the proportion of patients readmitted.\n\n\n\nCMS uses footnote codes to explain why certain results may be unavailable or require special interpretation. The prepared dataset includes a footnote_description variable to make these codes easier to understand.\n\n\n\n\n\n\n\nFootnote\nDescription\n\n\n\n\n1\nThe number of cases/patients is too few to report.\n\n\n5\nResults are not available for this reporting period.\n\n\n7\nNo cases met the criteria for this measure.\n\n\n29\nThis measure was calculated using partial performance period data due to a CMS-approved exception.\n\n\n\nSome values in the original CMS data are reported as N/A or Too Few to Report. These values should not be interpreted as zero.\n\nN/A: A value is unavailable.\nToo Few to Report: CMS did not report the readmission count.\nBlank footnote: No footnote code was assigned. This does not necessarily indicate missing data.\n\nThe footnote codes and the values in Number.of.Readmissions provide different types of information. Students should examine both when interpreting the dataset."
   },
   {
-    "objectID": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
-    "href": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
-    "section": "Data Source and Licensing",
-    "text": "Data Source and Licensing\nOriginal source: Our World in Data – Daily supply of calories per person.\nThe data are based primarily on Food and Agriculture Organization of the United Nations (FAO) Food Balances data. Our World in Data combines data from the old and new FAOSTAT Food Balances methodologies for observations after 1960.\nThe original OWID dataset also incorporates historical estimates from published research and other sources. See the original chart’s metadata for detailed source and processing information.\nAttribution:\nFood and Agriculture Organization of the United Nations (2026); Harris et al. (2015); Floud et al. (2011); Jonsson (1998); Grigg (1995); Fogel (2004); Food and Agriculture Organization of the United Nations (2000); Food and Agriculture Organization of the United Nations (1949); USDA Economic Research Service (ERS) (2015) – with major processing by Our World in Data.\nLicense: Creative Commons Attribution 4.0 International (CC BY 4.0).\nThe processed data may be shared and adapted with appropriate attribution. See the CC BY 4.0 license."
-  },
-  {
-    "objectID": "data/food/calorie_supply_1974_2024.html#download-the-data",
-    "href": "data/food/calorie_supply_1974_2024.html#download-the-data",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
-    "section": "Download the Data",
-    "text": "Download the Data\nDownload the CSV file\nThe dataset contains one observation per country or territory. Only entities with available observations in both 1974 and 2024 are included."
-  },
-  {
-    "objectID": "data/food/calorie_supply_1974_2024.html#variables",
-    "href": "data/food/calorie_supply_1974_2024.html#variables",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
-    "section": "Variables",
-    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\ncountry\nCountry or territory name\nCategorical\n\n\ncode\nThree-letter country or territory code\nCategorical\n\n\ncalories_1974\nDaily calorie supply per person in 1974\nNumerical\n\n\ncalories_2024\nDaily calorie supply per person in 2024\nNumerical\n\n\nchange\nDifference between 2024 and 1974 calorie supply\nNumerical\n\n\n\nThe change variable is calculated as:\nchange = calories_2024 - calories_1974\nA positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease."
-  },
-  {
-    "objectID": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
-    "href": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "objectID": "data/health/hospital_readmissions_reduction_program.html#ideas-for-statistical-exploration",
+    "href": "data/health/hospital_readmissions_reduction_program.html#ideas-for-statistical-exploration",
+    "title": "Data for Exploration",
     "section": "Ideas for Statistical Exploration",
-    "text": "Ideas for Statistical Exploration\nHere are some questions that can be explored using this dataset.\n\nComparing distributions\n\nHow does the distribution of daily calorie supply across countries compare between 1974 and 2024?\nCompare the means, medians, and standard deviations for the two years.\nCreate side-by-side boxplots to visualize differences in the distributions.\n\n\n\nExamining changes\n\nWhat is the distribution of the change in daily calorie supply?\nWhat are the mean and median changes?\nHow many countries or territories experienced an increase? How many experienced a decrease?\nAre there any unusually large increases or decreases?\n\n\n\nExploring relationships\n\nCreate a scatterplot of 1974 calorie supply versus 2024 calorie supply.\nIs there an association between calorie supply in 1974 and calorie supply in 2024?\nDo entities with lower calorie supply in 1974 tend to have larger increases?"
+    "text": "Ideas for Statistical Exploration\nThe Hospital Readmissions Reduction Program dataset offers opportunities to explore quantitative and categorical data, compare distributions, and investigate differences among hospitals.\n\nComparing Hospitals Across States\nChoose one readmission measure and investigate how Excess Readmission Ratios vary across states.\nPossible questions:\n\nHow do the distributions of Excess Readmission Ratios compare across selected states?\nWhich states have the highest and lowest median Excess Readmission Ratios?\nHow does variability differ across states?\nAre there unusual observations or potential outliers?\n\nPossible graphs: Side-by-side boxplots or histograms.\n\n\nComparing Readmission Ratios to the Expected Level\nAn Excess Readmission Ratio of 1 represents the expected readmission level.\n\nWhat proportion of hospitals in each state have a ratio greater than 1?\nHow do these proportions compare across states?\nAre there noticeable differences among states?\n\nPossible graphs: Bar graphs of proportions.\n\n\nExploring Variation Among Hospitals\nInvestigate how much hospital results vary within a state.\n\nWhich states have the greatest variability in Excess Readmission Ratios?\nAre states with similar medians also similar in variability?\nHow do the means and medians compare?\n\nPossible numerical summaries: Mean, median, standard deviation, and interquartile range.\n\n\nImportant Considerations\n\nEach observation represents a hospital-measure combination, not an individual patient.\nCompare the same readmission measure across states.\nStates have different numbers of hospitals, so sample sizes will vary.\nOnly use reported numerical Excess Readmission Ratios when calculating summary statistics.\nDifferences in readmission ratios do not, by themselves, establish differences in hospital quality or explain why those differences occur."
   },
   {
-    "objectID": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
-    "href": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
-    "section": "Notes and Limitations",
-    "text": "Notes and Limitations\nCalorie supply is not the same as calorie consumption.\nThe measure represents the amount of food available for consumption per person. It does not account for food wasted by consumers and therefore may overstate actual calorie consumption.\nThe data do not measure individual diets.\nEach observation represents an average for a country or territory. It does not describe differences among individuals or groups within that population.\nThe dataset includes countries and territories.\nThe 140 observations should not necessarily be interpreted as 140 independent countries. Some observations may represent territories or other geographic entities.\nOnly entities with data in both years are included.\nThis dataset excludes entities without an observation in either 1974 or 2024. Consequently, the countries and territories represented may not reflect the entire world.\nData processing and methodology.\nThe original OWID dataset combines the old and new FAOSTAT Food Balances methodologies. Although both selected years are after 1960, users should consult the original source documentation when interpreting long-term comparisons."
+    "objectID": "data/animals/animal_shelter_intakes.html",
+    "href": "data/animals/animal_shelter_intakes.html",
+    "title": "Animal Shelter Intakes",
+    "section": "",
+    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
   },
   {
-    "objectID": "data/food/calorie_supply_1974_2024.html#citation",
-    "href": "data/food/calorie_supply_1974_2024.html#citation",
-    "title": "Daily Calorie Supply: 1974 vs. 2024",
-    "section": "Citation",
-    "text": "Citation\nOur World in Data. (2026). Daily supply of calories per person. Based on data from the Food and Agriculture Organization of the United Nations and other sources. https://ourworldindata.org/grapher/daily-per-capita-caloric-supply."
+    "objectID": "data/animals/animal_shelter_intakes.html#overview",
+    "href": "data/animals/animal_shelter_intakes.html#overview",
+    "title": "Animal Shelter Intakes",
+    "section": "",
+    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#data-source",
+    "href": "data/animals/animal_shelter_intakes.html#data-source",
+    "title": "Animal Shelter Intakes",
+    "section": "Data Source",
+    "text": "Data Source\nOrganization: Austin Animal Center\nOriginal dataset: Austin Animal Center Intakes\nGeographic area: Austin, Texas, United States\nNumber of observations: 1,000\nDate range: November 14, 2026 – December 21, 2026\nLicense and reuse information: See the original dataset’s terms and conditions.\n## Download the Data\nLicensing and Attribution\nThe original data are publicly accessible through the City of Austin Open Data Portal. However, the portal identifies the dataset’s license as unspecified. Permission to redistribute a modified or curated version has not been established.\nFor this reason, a downloadable version is not currently provided. Please consult the original dataset for access to the source data."
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#variables",
+    "href": "data/animals/animal_shelter_intakes.html#variables",
+    "title": "Animal Shelter Intakes",
+    "section": "Variables",
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\nanimal_id\nUnique identifier assigned to an animal.\nIdentifier\n\n\ntype\nType of animal.\nCategorical\n\n\nsource_name\nSource associated with the animal’s intake.\nCategorical\n\n\npreviously_spayed_neutered\nWhether the animal was previously spayed or neutered.\nCategorical\n\n\nintake_date\nDate the animal entered the shelter.\nDate\n\n\ndate_of_birth\nRecorded or estimated date of birth.\nDate\n\n\nage_years\nEstimated age of the animal at intake, in years.\nNumerical"
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
+    "href": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
+    "title": "Animal Shelter Intakes",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nWhat types of animals are most commonly brought to the shelter?\nDoes the distribution of animal intakes vary over time?\nWhat is the distribution of estimated animal ages?\nWhat proportion of animals were previously spayed or neutered?\nDoes the distribution of ages differ between animal types?\nAre there differences in intake sources among animal types?"
+  },
+  {
+    "objectID": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
+    "href": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
+    "title": "Animal Shelter Intakes",
+    "section": "Notes About the Data",
+    "text": "Notes About the Data\n\nAnimal ages are calculated using the recorded date of birth and intake date.\nDates of birth may be estimates rather than verified birth dates.\nMissing values should be treated as unknown rather than interpreted as zero or as a particular category."
+  },
+  {
+    "objectID": "dataset_template.html#data-source",
+    "href": "dataset_template.html#data-source",
+    "title": "title",
+    "section": "Data Source",
+    "text": "Data Source\nOrganization:\nOriginal dataset: name\nGeographic area:\nNumber of observations:\nDate range:\nLicense and reuse information:\n# Download the Data\nDownload name dataset\nThe downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.\n–&gt; ```"
+  },
+  {
+    "objectID": "dataset_template.html#variables",
+    "href": "dataset_template.html#variables",
+    "title": "title",
+    "section": "Variables",
+    "text": "Variables\n\n\n\nVariable\nDescription\nType\n\n\n\n\nname\ndesription.\nType"
+  },
+  {
+    "objectID": "dataset_template.html#ideas-for-statistical-exploration",
+    "href": "dataset_template.html#ideas-for-statistical-exploration",
+    "title": "title",
+    "section": "Ideas for Statistical Exploration",
+    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nquestion?"
+  },
+  {
+    "objectID": "dataset_template.html#notes-about-the-data",
+    "href": "dataset_template.html#notes-about-the-data",
+    "title": "title",
+    "section": "Notes About the Data",
+    "text": "Notes About the Data"
   },
   {
     "objectID": "data/agriculture-energy/agricultural_energy_saving_technologies.html",
@@ -147,74 +182,60 @@
     "text": "Citation\nPetropoulou, A. S., & Konstantinos Nychas. (2026). EU-wide database on the energy-saving technologies [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25290619"
   },
   {
-    "objectID": "dataset_template.html#data-source",
-    "href": "dataset_template.html#data-source",
-    "title": "title",
-    "section": "Data Source",
-    "text": "Data Source\nOrganization:\nOriginal dataset: name\nGeographic area:\nNumber of observations:\nDate range:\nLicense and reuse information:\n# Download the Data\nDownload name dataset\nThe downloadable file is in CSV format and can be imported into R, Excel, or other statistical software.\n–&gt; ```"
-  },
-  {
-    "objectID": "dataset_template.html#variables",
-    "href": "dataset_template.html#variables",
-    "title": "title",
-    "section": "Variables",
-    "text": "Variables\n\n\n\nVariable\nDescription\nType\n\n\n\n\nname\ndesription.\nType"
-  },
-  {
-    "objectID": "dataset_template.html#ideas-for-statistical-exploration",
-    "href": "dataset_template.html#ideas-for-statistical-exploration",
-    "title": "title",
-    "section": "Ideas for Statistical Exploration",
-    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nquestion?"
-  },
-  {
-    "objectID": "dataset_template.html#notes-about-the-data",
-    "href": "dataset_template.html#notes-about-the-data",
-    "title": "title",
-    "section": "Notes About the Data",
-    "text": "Notes About the Data"
-  },
-  {
-    "objectID": "data/animals/animal_shelter_intakes.html",
-    "href": "data/animals/animal_shelter_intakes.html",
-    "title": "Animal Shelter Intakes",
+    "objectID": "data/food/calorie_supply_1974_2024.html",
+    "href": "data/food/calorie_supply_1974_2024.html",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "",
-    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
+    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
   },
   {
-    "objectID": "data/animals/animal_shelter_intakes.html#overview",
-    "href": "data/animals/animal_shelter_intakes.html#overview",
-    "title": "Animal Shelter Intakes",
+    "objectID": "data/food/calorie_supply_1974_2024.html#overview",
+    "href": "data/food/calorie_supply_1974_2024.html#overview",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "",
-    "text": "This dataset contains records of animals entering the Austin Animal Center. It provides information about animal type, intake source, spay/neuter status, and dates associated with each animal.\nThe dataset can be used to explore patterns in animal shelter intakes and investigate relationships between categorical and quantitative variables."
+    "text": "How has the amount of food energy available per person changed around the world?\nThis dataset compares daily calorie supply per person in 1974 and 2024 across 140 countries and territories. It provides an opportunity to explore changes in food availability over time using paired quantitative data.\nThe variable measures the amount of food energy available for consumption, expressed in kilocalories per person per day. It does not necessarily represent the number of calories people actually consume.\n\n\n\nObservations: 140 countries and territories\nTime periods: 1974 and 2024\nVariables: 5\nUnit of measurement: Kilocalories per person per day\nData type: Paired quantitative data"
   },
   {
-    "objectID": "data/animals/animal_shelter_intakes.html#data-source",
-    "href": "data/animals/animal_shelter_intakes.html#data-source",
-    "title": "Animal Shelter Intakes",
-    "section": "Data Source",
-    "text": "Data Source\nOrganization: Austin Animal Center\nOriginal dataset: Austin Animal Center Intakes\nGeographic area: Austin, Texas, United States\nNumber of observations: 1,000\nDate range: November 14, 2026 – December 21, 2026\nLicense and reuse information: See the original dataset’s terms and conditions.\n## Download the Data\nLicensing and Attribution\nThe original data are publicly accessible through the City of Austin Open Data Portal. However, the portal identifies the dataset’s license as unspecified. Permission to redistribute a modified or curated version has not been established.\nFor this reason, a downloadable version is not currently provided. Please consult the original dataset for access to the source data."
+    "objectID": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
+    "href": "data/food/calorie_supply_1974_2024.html#data-source-and-licensing",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Data Source and Licensing",
+    "text": "Data Source and Licensing\nOriginal source: Our World in Data – Daily supply of calories per person.\nThe data are based primarily on Food and Agriculture Organization of the United Nations (FAO) Food Balances data. Our World in Data combines data from the old and new FAOSTAT Food Balances methodologies for observations after 1960.\nThe original OWID dataset also incorporates historical estimates from published research and other sources. See the original chart’s metadata for detailed source and processing information.\nAttribution:\nFood and Agriculture Organization of the United Nations (2026); Harris et al. (2015); Floud et al. (2011); Jonsson (1998); Grigg (1995); Fogel (2004); Food and Agriculture Organization of the United Nations (2000); Food and Agriculture Organization of the United Nations (1949); USDA Economic Research Service (ERS) (2015) – with major processing by Our World in Data.\nLicense: Creative Commons Attribution 4.0 International (CC BY 4.0).\nThe processed data may be shared and adapted with appropriate attribution. See the CC BY 4.0 license."
   },
   {
-    "objectID": "data/animals/animal_shelter_intakes.html#variables",
-    "href": "data/animals/animal_shelter_intakes.html#variables",
-    "title": "Animal Shelter Intakes",
+    "objectID": "data/food/calorie_supply_1974_2024.html#download-the-data",
+    "href": "data/food/calorie_supply_1974_2024.html#download-the-data",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Download the Data",
+    "text": "Download the Data\nDownload the CSV file\nThe dataset contains one observation per country or territory. Only entities with available observations in both 1974 and 2024 are included."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#variables",
+    "href": "data/food/calorie_supply_1974_2024.html#variables",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "Variables",
-    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\nanimal_id\nUnique identifier assigned to an animal.\nIdentifier\n\n\ntype\nType of animal.\nCategorical\n\n\nsource_name\nSource associated with the animal’s intake.\nCategorical\n\n\npreviously_spayed_neutered\nWhether the animal was previously spayed or neutered.\nCategorical\n\n\nintake_date\nDate the animal entered the shelter.\nDate\n\n\ndate_of_birth\nRecorded or estimated date of birth.\nDate\n\n\nage_years\nEstimated age of the animal at intake, in years.\nNumerical"
+    "text": "Variables\n\n\n\n\n\n\n\n\nVariable\nDescription\nType\n\n\n\n\ncountry\nCountry or territory name\nCategorical\n\n\ncode\nThree-letter country or territory code\nCategorical\n\n\ncalories_1974\nDaily calorie supply per person in 1974\nNumerical\n\n\ncalories_2024\nDaily calorie supply per person in 2024\nNumerical\n\n\nchange\nDifference between 2024 and 1974 calorie supply\nNumerical\n\n\n\nThe change variable is calculated as:\nchange = calories_2024 - calories_1974\nA positive value indicates an increase in daily calorie supply, while a negative value indicates a decrease."
   },
   {
-    "objectID": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
-    "href": "data/animals/animal_shelter_intakes.html#ideas-for-statistical-exploration",
-    "title": "Animal Shelter Intakes",
+    "objectID": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
+    "href": "data/food/calorie_supply_1974_2024.html#ideas-for-statistical-exploration",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
     "section": "Ideas for Statistical Exploration",
-    "text": "Ideas for Statistical Exploration\nHere are some questions you could investigate using this dataset:\n\nWhat types of animals are most commonly brought to the shelter?\nDoes the distribution of animal intakes vary over time?\nWhat is the distribution of estimated animal ages?\nWhat proportion of animals were previously spayed or neutered?\nDoes the distribution of ages differ between animal types?\nAre there differences in intake sources among animal types?"
+    "text": "Ideas for Statistical Exploration\nHere are some questions that can be explored using this dataset.\n\nComparing distributions\n\nHow does the distribution of daily calorie supply across countries compare between 1974 and 2024?\nCompare the means, medians, and standard deviations for the two years.\nCreate side-by-side boxplots to visualize differences in the distributions.\n\n\n\nExamining changes\n\nWhat is the distribution of the change in daily calorie supply?\nWhat are the mean and median changes?\nHow many countries or territories experienced an increase? How many experienced a decrease?\nAre there any unusually large increases or decreases?\n\n\n\nExploring relationships\n\nCreate a scatterplot of 1974 calorie supply versus 2024 calorie supply.\nIs there an association between calorie supply in 1974 and calorie supply in 2024?\nDo entities with lower calorie supply in 1974 tend to have larger increases?"
   },
   {
-    "objectID": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
-    "href": "data/animals/animal_shelter_intakes.html#notes-about-the-data",
-    "title": "Animal Shelter Intakes",
-    "section": "Notes About the Data",
-    "text": "Notes About the Data\n\nAnimal ages are calculated using the recorded date of birth and intake date.\nDates of birth may be estimates rather than verified birth dates.\nMissing values should be treated as unknown rather than interpreted as zero or as a particular category."
+    "objectID": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
+    "href": "data/food/calorie_supply_1974_2024.html#notes-and-limitations",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Notes and Limitations",
+    "text": "Notes and Limitations\nCalorie supply is not the same as calorie consumption.\nThe measure represents the amount of food available for consumption per person. It does not account for food wasted by consumers and therefore may overstate actual calorie consumption.\nThe data do not measure individual diets.\nEach observation represents an average for a country or territory. It does not describe differences among individuals or groups within that population.\nThe dataset includes countries and territories.\nThe 140 observations should not necessarily be interpreted as 140 independent countries. Some observations may represent territories or other geographic entities.\nOnly entities with data in both years are included.\nThis dataset excludes entities without an observation in either 1974 or 2024. Consequently, the countries and territories represented may not reflect the entire world.\nData processing and methodology.\nThe original OWID dataset combines the old and new FAOSTAT Food Balances methodologies. Although both selected years are after 1960, users should consult the original source documentation when interpreting long-term comparisons."
+  },
+  {
+    "objectID": "data/food/calorie_supply_1974_2024.html#citation",
+    "href": "data/food/calorie_supply_1974_2024.html#citation",
+    "title": "Daily Calorie Supply: 1974 vs. 2024",
+    "section": "Citation",
+    "text": "Citation\nOur World in Data. (2026). Daily supply of calories per person. Based on data from the Food and Agriculture Organization of the United Nations and other sources. https://ourworldindata.org/grapher/daily-per-capita-caloric-supply."
   },
   {
     "objectID": "data/health/student-health.html",
