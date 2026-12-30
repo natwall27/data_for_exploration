@@ -1,0 +1,11 @@
+<div class="dataset-card">
+
+### Agricultural Energy-Saving Technologies
+
+Explore an inventory of 137 technologies related to energy efficiency and resource savings across livestock, fertilization, greenhouses, and crop innovations.
+
+**Topics:** Agriculture, Energy, Sustainability
+
+[Explore this dataset](data/agriculture-energy/agricultural_energy_saving_technologies.html)
+
+</div>

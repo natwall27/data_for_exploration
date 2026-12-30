@@ -50,6 +50,16 @@ Explore changes in daily calorie supply per person across 140 countries and terr
 [Explore this dataset](data/food/calorie_supply_1974_2024.html)
 :::
 
+::: dataset-card
+### Agricultural Energy-Saving Technologies
+
+Explore an inventory of 137 technologies related to energy efficiency and resource savings across livestock, fertilization, greenhouses, and crop innovations.
+
+**Topics:** Agriculture, Energy, Sustainability
+
+[Explore this dataset](data/agriculture-energy/agricultural_energy_saving_technologies.html)
+:::
+
 ## More Datasets Coming Soon
 
 We're building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.

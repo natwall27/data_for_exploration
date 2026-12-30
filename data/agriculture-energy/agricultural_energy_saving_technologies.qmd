@@ -1,0 +1,67 @@
+---
+title: "Agricultural Energy-Saving Technologies"
+subtitle: "An inventory of technologies across four agricultural sectors"
+format:
+  html:
+    toc: true
+---
+
+## Overview
+
+This dataset is an inventory of energy-saving technologies identified for use in agriculture. It contains **137 technology records** across four sectors: livestock, fertilization, greenhouses, and crop innovations.
+
+The records describe technologies, their providers and purposes, and information compiled about reported costs, energy use, potential savings, expected lifetime, and supporting evidence. The data are technology-level records, not observations from a sample of farms.
+
+## Data Source and Licensing
+
+**Original source:** Petropoulou, A. S., & Konstantinos Nychas. (2026). *EU-wide database on the energy-saving technologies* [Dataset]. Zenodo. <https://doi.org/10.5281/zenodo.25290619>
+
+**Project context:** The database was developed as part of the AgEnRes project (Analysing of Fossil-Energy Dependence in Agriculture to Increase Resilience against Input Price Fluctuations), funded by the European Union through the Horizon Europe Research and Innovation Programme (Grant Agreement No. 101136474). The workbook identifies the Agricultural University of Athens as responsible for development, compilation, and verification.
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0). See the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+
+**Attribution:** Petropoulou, A. S., & Konstantinos Nychas (2026), *EU-wide database on the energy-saving technologies*, Zenodo, <https://doi.org/10.5281/zenodo.25290619>.
+
+Data for Exploration provides a curated CSV derived from the workbook's "Harmonized Database" sheet. Three rows without a Technology ID were excluded, leaving 137 records. Column names were standardized to lowercase snake_case. The original workbook is also provided below. These are the only changes made for this student-facing version.
+
+## Downloads
+
+- [Download the curated CSV](agricultural_energy_saving_technologies.csv)
+- [Download the original Excel workbook](EU-wide_database_energy_saving_technologies_original.xlsx)
+
+## Variables
+
+The curated CSV contains 39 columns. The main groups of variables include:
+
+| Variable group | Examples |
+|---|---|
+| Identification and classification | `technology_id`, `sector`, `list_of_innovations`, `purpose` |
+| Technology and provider | `technology_name`, `provider`, `description`, `keywords`, `website` |
+| Costs and equipment lifetime | `reported_cost_eur`, `depreciation_rate`, `maintenance_rate`, `expected_lifetime_years` |
+| Energy information | `fuel_energy_carrier`, `energy_consumption_kwh`, `fuel_saving`, `energy_saving`, `energy_generation_kwh` |
+| Other reported outcomes | `yield_increase`, `fertilization_savings`, `pesticide_savings`, `labor_saving`, `feed_waste_saving` |
+| Supporting information | Reference fields, `livestock_type`, `scale_of_farm`, `extra_info`, `evidence_basis` |
+
+The CSV retains the source workbook's reported values and reference fields. Some values are numeric, while others are ranges, text descriptions, dashes, or blank entries. They have not been converted into a common measurement scale.
+
+## Ideas for Statistical Exploration
+
+- Create a frequency table or bar chart showing the number of technologies in each sector.
+- Compare the types of technologies or purposes represented across sectors.
+- Examine how often cost, energy consumption, or energy-saving information is reported.
+- Explore the distribution of reported expected lifetimes, after checking and cleaning the values.
+- Classify the evidence basis and compare the frequency of different evidence categories.
+- Investigate missingness: which variables are most often reported, and does reporting differ by sector?
+
+## Notes and Limitations
+
+- **Not a representative sample of farms:** Each row represents a technology, not an individual farm, farmer, or installation. The records should not be treated as a random or representative sample of agricultural operations in Europe.
+- **Reported values are heterogeneous:** Cost, energy consumption, savings, and lifetime fields may contain numbers, ranges, text, or missing values. Definitions, units, and contexts may differ across technologies. These fields should not be compared directly without careful cleaning and verification.
+- **Some values are estimates:** The workbook states that where manufacturer-specific information was unavailable, some values may have been derived from scientific literature, comparable technologies, or estimation methods. Such values are indicative, not necessarily manufacturer-confirmed.
+- **Information can change:** The workbook reports that the latest verification was completed on October 21, 2026. Prices, specifications, and performance may have changed since then.
+- **Check original references:** Users should consult the cited sources and verify technical and financial details with technology providers before making investment or operational decisions.
+- **Geographic interpretation:** Although the database is described as EU-wide, individual records should not be interpreted as observations from every EU country. The harmonized sheet does not provide a consistent country-of-observation variable for all records.
+
+## Citation
+
+Petropoulou, A. S., & Konstantinos Nychas. (2026). *EU-wide database on the energy-saving technologies* [Dataset]. Zenodo. <https://doi.org/10.5281/zenodo.25290619>
