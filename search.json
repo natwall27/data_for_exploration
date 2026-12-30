@@ -263,6 +263,13 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "Data for Exploration was developed and authored by Nat Wall with substantial assistance from ChatGPT (OpenAI), a generative AI tool.\nChatGPT was used throughout the development process to assist with project planning, website design and development, writing and editing documentation, developing and troubleshooting R scripts, preparing datasets for educational use, and evaluating data sources and licensing information.\nThe selection of datasets, educational objectives, and decisions about how data are presented were made by the human author, Nat Wall. AI-generated suggestions, code, and written material were reviewed, revised, and tested as part of the development process. The human author, Nat Wall, retains responsibility for the content, accuracy, interpretation, attribution, and ongoing maintenance of this website.\nOriginal datasets remain attributed to their respective creators and sources. AI assistance in preparing or documenting a dataset does not imply that ChatGPT created the original data or that the original dataset’s licensing terms have changed."
+  },
+  {
+    "objectID": "about.html#ai-assistance-and-acknowledgment",
+    "href": "about.html#ai-assistance-and-acknowledgment",
+    "title": "About",
+    "section": "",
+    "text": "Data for Exploration was developed and authored by Nat Wall with substantial assistance from ChatGPT (OpenAI), a generative AI tool.\nChatGPT was used throughout the development process to assist with project planning, website design and development, writing and editing documentation, developing and troubleshooting R scripts, preparing datasets for educational use, and evaluating data sources and licensing information.\nThe selection of datasets, educational objectives, and decisions about how data are presented were made by the human author, Nat Wall. AI-generated suggestions, code, and written material were reviewed, revised, and tested as part of the development process. The human author, Nat Wall, retains responsibility for the content, accuracy, interpretation, attribution, and ongoing maintenance of this website.\nOriginal datasets remain attributed to their respective creators and sources. AI assistance in preparing or documenting a dataset does not imply that ChatGPT created the original data or that the original dataset’s licensing terms have changed."
   }
 ]
