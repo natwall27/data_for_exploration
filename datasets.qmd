@@ -60,6 +60,16 @@ Explore an inventory of 137 technologies related to energy efficiency and resour
 [Explore this dataset](data/agriculture-energy/agricultural_energy_saving_technologies.html)
 :::
 
+::: dataset-card
+### Hospital Readmissions: FY 2026
+
+Explore hospital-level readmission results across six medical conditions, with opportunities to compare risk-adjusted readmission ratios across states.
+
+**Topics:** Health, Hospitals, Public Health
+
+[Explore this dataset](data/health/hospital_readmissions_reduction_program.html)
+:::
+
 ## More Datasets Coming Soon
 
 We're building a collection of real-world datasets covering health, animals, economics, education, the environment, and much more.

@@ -1,3 +1,27 @@
+## Overview
+
+The Hospital Readmissions Reduction Program (HRRP) is a Medicare program administered by the Centers for Medicare & Medicaid Services (CMS). It encourages hospitals to reduce avoidable hospital readmissions by adjusting Medicare payments based on readmission performance.
+
+This dataset contains hospital-level results for six types of readmissions. Each row represents one hospital's result for one measure. A hospital may therefore appear in multiple rows.
+
+The data provide opportunities to explore differences in hospital readmission results, examine distributions, and investigate how reported results vary across measures.
+
+## Data Source and Licensing
+
+**Source:** Centers for Medicare & Medicaid Services (CMS), [Hospital Readmissions Reduction Program – Hospital](https://data.cms.gov/provider-data/dataset/9n3s-kdb3).
+
+**Reporting period:** July 1, 2021 – June 30, 2024.
+
+**Program year:** FY 2026.
+
+**Attribution:** Data are provided by the Centers for Medicare & Medicaid Services. Please refer to the CMS dataset page for source documentation and applicable terms of use.
+
+## Download the Data
+
+[Download the FY 2026 HRRP dataset](FY_2026_HRRP.csv)
+
+The downloadable file has been prepared for use in introductory statistics. It includes the original CMS variables and an additional variable, `footnote_description`, that provides descriptions of CMS footnote codes.
+
 ## Understanding the Data
 
 ### Unit of Observation
@@ -24,7 +48,7 @@ These measures represent different patient populations and medical conditions. C
 ### Variables
 
 | Variable | Description |
-|------------------------------------|------------------------------------|
+|----|----|
 | `Facility.Name` | Name of the hospital |
 | `Facility.ID` | CMS identification number for the hospital |
 | `State` | State where the hospital is located |
@@ -54,7 +78,7 @@ The ratio is not a raw percentage or the proportion of patients readmitted.
 CMS uses footnote codes to explain why certain results may be unavailable or require special interpretation. The prepared dataset includes a `footnote_description` variable to make these codes easier to understand.
 
 | Footnote | Description |
-|------------------------------------|------------------------------------|
+|----|----|
 | 1 | The number of cases/patients is too few to report. |
 | 5 | Results are not available for this reporting period. |
 | 7 | No cases met the criteria for this measure. |
